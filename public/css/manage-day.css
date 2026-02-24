@@ -1,0 +1,132 @@
+.availability-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #1a1a1a;
+    color: #f0f0f0;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+h2, h3 {
+    color: #fff;
+    border-bottom: 2px solid #333;
+    padding-bottom: 8px;
+}
+
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+.alert.success {
+    background: #2ecc71;
+    color: #fff;
+}
+
+.alert.error {
+    background: #e74c3c;
+    color: #fff;
+}
+
+.quick-actions {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+.action{
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn.primary { background: #3498db; color: white; }
+.btn.secondary { background: #555; color: white; }
+.btn.warning { background: #f39c12; color: white; }
+.btn.success { background: #27ae60; color: white; }
+.btn.danger { background: #e74c3c; color: white; }
+.btn.info { background: #2980b9; color: white; }
+.btn.small { padding: 6px 12px; font-size: 0.9rem; }
+
+.btn:hover { opacity: 0.85; }
+.btn.info.small:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.form-group {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="time"] {
+    background: #111;
+    border: 1px solid #333;
+    padding: 8px;
+    border-radius: 6px;
+    color: white;
+}
+
+.slot-card {
+    padding: 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.slot-card.available {
+    background: #1f3b26;
+    border-left: 4px solid #27ae60;
+}
+
+.slot-card.booked {
+    background: #4b3b1f;
+    border-left: 4px solid #f39c12;
+}
+
+.booking-card {
+    background: #222;
+    border-radius: 10px;
+    margin: 15px 0;
+    padding: 15px;
+    border-left: 4px solid #3498db;
+}
+
+.booking-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.status {
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.status.pending { color: #f39c12; }
+.status.approved { color: #27ae60; }
+.status.completed { color: #3498db; }
+.status.rejected { color: #e74c3c; }
+
+.no-data {
+    text-align: center;
+    color: #bbb;
+    font-style: italic;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 30px;
+}
