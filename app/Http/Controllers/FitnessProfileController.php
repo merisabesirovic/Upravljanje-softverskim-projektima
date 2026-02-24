@@ -40,8 +40,6 @@ class FitnessProfileController extends Controller
         return redirect()->route('fitness.show')->with('success', 'Profil kreiran!');
     }
 
-
-    
     private function calculateCalories($weight, $height, $age, $gender, $goal) {
         $bmr = $gender === 'male'
             ? 88.36 + (13.4 * $weight) + (4.8 * $height) - (5.7 * $age)
